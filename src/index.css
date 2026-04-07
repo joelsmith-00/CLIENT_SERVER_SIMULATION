@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 7%;
+    --foreground: 180 10% 90%;
+
+    --card: 220 18% 10%;
+    --card-foreground: 180 10% 90%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 180 10% 90%;
+
+    --primary: 174 72% 50%;
+    --primary-foreground: 220 20% 7%;
+
+    --secondary: 220 15% 16%;
+    --secondary-foreground: 180 10% 80%;
+
+    --muted: 220 15% 14%;
+    --muted-foreground: 220 10% 50%;
+
+    --accent: 142 70% 45%;
+    --accent-foreground: 220 20% 7%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 18%;
+    --input: 220 15% 18%;
+    --ring: 174 72% 50%;
+
+    --radius: 0.5rem;
+
+    --warning: 38 92% 50%;
+    --info: 210 100% 60%;
+    --packet: 174 72% 50%;
+    --node-glow: 0 0% 100%;
+
+    --sidebar-background: 220 18% 10%;
+    --sidebar-foreground: 180 10% 90%;
+    --sidebar-primary: 174 72% 50%;
+    --sidebar-primary-foreground: 220 20% 7%;
+    --sidebar-accent: 220 15% 16%;
+    --sidebar-accent-foreground: 180 10% 90%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 174 72% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+  .glow-primary {
+    box-shadow: 0 0 20px hsl(174 72% 50% / 0.3), 0 0 60px hsl(174 72% 50% / 0.1);
+  }
+  .glow-accent {
+    box-shadow: 0 0 20px hsl(142 70% 45% / 0.3), 0 0 60px hsl(142 70% 45% / 0.1);
+  }
+  .glow-node {
+    box-shadow: 0 0 15px hsl(174 72% 50% / 0.4);
+  }
+  .grid-bg {
+    background-image: 
+      linear-gradient(hsl(220 15% 18% / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(220 15% 18% / 0.5) 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+  .scanline {
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      hsl(174 72% 50% / 0.03) 2px,
+      hsl(174 72% 50% / 0.03) 4px
+    );
+  }
+}
